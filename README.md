@@ -12,7 +12,7 @@ What's Included Inside This Single APK :
 
 4- Built-in Quran & Adhkar Shortcuts — Surah Al-Kahf, Surah Al-Baqarah, Morning Adhkar, Evening Adhkar, and Ruqyah.
 
-5- Phone Page + Parental Controls (http://<tv-ip>:8080, default PIN 1983, changeable in the web UI):
+5- Phone Page + Parental Controls (http://<tv-ip>:8080, PIN code, changeable in the web UI):
 Write & draw live on TV
 Lock / unlock TV screen with D-pad PIN pad
 Screen-time timer & Bedtime schedule
